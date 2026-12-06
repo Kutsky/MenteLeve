@@ -2,7 +2,7 @@
 
 Site responsivo (celular e notebook) do MenteLeve, feito em **React + Vite**, com o
 **mesmo Firebase** do app (Auth + Firestore, projeto `mind-share-gblka2`) e a mesma
-estética. Projeto Integrador / TCC — Yuri & Kauê.
+estética. Projeto Integrador / TCC — Yuri.
 
 ## Rodar
 
