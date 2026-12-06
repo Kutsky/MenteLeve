@@ -1,8 +1,6 @@
 # MenteLeve — versão site 🌿
 
-Site responsivo (celular e notebook) do MenteLeve, feito em **React + Vite**, com o
-**mesmo Firebase** do app (Auth + Firestore, projeto `mind-share-gblka2`) e a mesma
-estética. Projeto Integrador / TCC — Yuri.
+Site responsivo (celular e notebook) do MenteLeve, feito em **React + Vite + Firebase**. Projeto Integrador / TCC — Yuri.
 
 ## Rodar
 
@@ -72,18 +70,7 @@ para todos os membros).
 | Avisos (sino) | Atrasadas, vencendo hoje e **tarefas novas atribuídas a você**; lembrete 15 min antes do prazo para o executor (com o site aberto), com aviso do navegador opcional |
 | Papéis | Criança/Dependente só vê e conclui o que executa, comenta e usa o mural; não cria/edita/exclui |
 
-### Diferenças em relação ao app (de propósito)
-
-- Tocar numa tarefa abre os detalhes; o status muda por botões (**Iniciar / Concluir / Reabrir**).
-  Concluída não volta mais para Pendente por toque acidental.
-- Prazo agora é `Timestamp` (+ `prazoComHora`); tarefas antigas em texto continuam sendo lidas.
-- Escritas que mexem em vários documentos usam `writeBatch` (tudo ou nada).
-- Os membros e as tarefas são lidos **uma vez só**, em tempo real, para todas as telas.
-- Login com Apple foi removido (exige conta paga de desenvolvedor).
-- Não há push para o celular de outra pessoa (exigiria Cloud Functions e o plano Blaze):
-  os lembretes e avisos funcionam enquanto o site está aberto.
-
-### Novas coleções/campos no Firestore
+### Campos no Firestore
 
 - `convites/{codigo}` = `{ grupoId, adminId, papel, createdAt }` — o `papel` do convite define o papel de quem entra
 - `gruposFamiliares/{g}/config/convites` = `{ codigoAdulto, codigoDependente }` — só adultos leem
